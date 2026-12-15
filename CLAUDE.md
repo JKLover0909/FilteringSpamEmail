@@ -16,4 +16,4 @@ Spam email classification using text features (Bag-of-Words / TF-IDF / word2vec 
 ## Rules
 - Do not modify or rename files in `TrainData/` or `TestData_nolabel/` (labels come from file names/folders).
 - Never commit secrets or personal data; the email corpora are treated as read-only data.
-- The notebook may contain machine-specific paths and nltk data locations; fix paths to be relative rather than hard-coding new absolute ones.
+- The notebook reads and writes paths relative to its own folder (`../TrainData/...`, `../TestData_nolabel/Testdata`, `x.csv`, `y.csv`); run Jupyter so it starts in `pythonspamemail/` (the default). Keep new paths relative; nltk corpora go to nltk's default data folder via `nltk.download`.
